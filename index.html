@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Proses - Subhan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>💻 Manajemen Proses</h1>
+      <p>By <span class="username">Subhan (8020240026)</span></p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#batch">Batch System</a></li>
+        <li><a href="#critical">Critical Section</a></li>
+        <li><a href="#pcb">Process Control Block</a></li>
+        <li><a href="#distributed">Distributed Processing</a></li>
+        <li><a href="#handheld">Handheld</a></li>
+        <li><a href="#thread">Thread</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Card Template -->
+    <section id="batch" class="card">
+      <h2>1. Batch System</h2>
+      <button class="expand-btn">Lihat Detail</button>
+      <div class="card-content">
+        <p>Sistem batch adalah pemrosesan tugas secara otomatis tanpa interaksi pengguna, di mana pekerjaan yang serupa dikelompokkan menjadi "batch" dan diproses secara berurutan. Contohnya termasuk sistem penggajian bulanan, pembuatan laporan bank, dan pemrosesan data dalam volume besar, yang semuanya berjalan tanpa campur tangan langsung manusia di setiap langkahnya.</p>
+        <p><strong>Contoh:</strong> Sistem penggajian: Menghitung dan memproses gaji untuk semua karyawan sekaligus, biasanya dilakukan secara mingguan atau bulanan.</p>
+        <p><strong>Contoh:</strong> Pembuatan laporan bank: Menghasilkan laporan keuangan secara berkala, seperti laporan akhir hari (end-of-day) yang memproses semua transaksi hari itu.</p>
+        <p><strong>Contoh:</strong> Pemrosesan data besar: Membersihkan, mengubah, dan mengagregasi data dalam jumlah besar untuk analisis dan laporan.</p>
+        <p><strong>Contoh:</strong> Pencadangan data otomatis: Mencadangkan data dari berbagai sumber secara terjadwal untuk memastikan data tetap aman dan tersedia.</p>
+        <p><strong>Contoh:</strong> Penagihan telekomunikasi: Menghitung tarif dan membuat tagihan untuk jutaan panggilan yang terjadi dalam satu periode penagihan.</p>
+        <p><strong>Referensi:</strong> <a href="https://www.investopedia.com/terms/b/batch-processing.asp#:~:text=Fitur%20Offline,tanpa%20mengganggu%20rutinitas%20harian%20organisasi." target="_blank">Investopedia</a></p>
+      </div>
+    </section>
+
+    <section id="critical" class="card">
+      <h2>2. Critical Section</h2>
+      <button class="expand-btn">Lihat Detail</button>
+      <div class="card-content">
+        <p>Critical section adalah bagian dari kode yang mengakses sumber daya bersama (seperti variabel atau berkas) dan hanya bisa dieksekusi oleh satu proses atau thread pada satu waktu untuk mencegah kondisi balapan (race condition).</p>
+        <p><strong>Contoh:</strong> umumnya adalah ketika beberapa thread memperbarui saldo rekening bank secara bersamaan; critical section memastikan hanya satu thread yang bisa mengakses dan memperbarui saldo pada satu waktu untuk menghindari data yang tidak konsisten.</p>
+        <p><strong>Referensi:</strong> <a href="https://en.wikipedia.org/wiki/Critical_section" target="_blank">Wikipedia</a></p>
+      </div>
+    </section>
+
+    <section id="pcb" class="card">
+      <h2>3. Process Control Block (PCB)</h2>
+      <button class="expand-btn">Lihat Detail</button>
+      <div class="card-content">
+        <p>Process Control Block (PCB) adalah struktur data yang digunakan sistem operasi untuk menyimpan semua informasi tentang suatu proses, seperti ID proses, status, register CPU, dan informasi memori. PCB bertindak seperti kartu identitas untuk setiap proses, memungkinkan sistem operasi untuk mengelola, menjadwalkan, dan mengalokasikan sumber daya secara efisien.</p>
+        <p><strong>Contoh:</strong> dapat ditemukan pada informasi yang disimpan dalam PCB ketika membuka aplikasi seperti browser web (misalnya, Chrome) atau aplikasi pengolah kata (misalnya, Microsoft Word); sistem operasi akan membuat PCB untuk setiap proses ini untuk melacak status, memori yang digunakan, dan instruksi yang sedang dieksekusi.</p>
+        <p><strong>Referensi:</strong> <a href="https://id.scribd.com/document/616233003/PCB" target="_blank">Scribd</a></p>
+      </div>
+    </section>
+
+    <section id="distributed" class="card">
+      <h2>4. Distributed Processing</h2>
+      <button class="expand-btn">Lihat Detail</button>
+      <div class="card-content">
+        <p>Distributed processing adalah metode di mana tugas komputasi yang kompleks dibagi menjadi bagian-bagian kecil dan dijalankan secara bersamaan di beberapa komputer atau prosesor yang terhubung dalam jaringan.</p>
+        <p><strong>Contoh:</strong> Layanan Cloud: Penyedia layanan cloud seperti AWS menggunakan pemrosesan terdistribusi untuk menyimpan dan memproses data dalam jumlah besar.</p>
+        <p><strong>Contoh:</strong> Analisis Big Data: Perusahaan menganalisis data pelanggan, tren pasar, dan pola perilaku dengan memproses data besar tersebut di banyak mesin secara bersamaan.</p>
+        <p><strong>Contoh:</strong> Gim Daring Multipemain (MMO): Aksi, pemain, dan dunia dalam gim dikelola oleh banyak server yang bekerja sama sehingga pengalaman bermain terasa mulus meskipun dimainkan oleh ribuan orang.</p>
+        <p><strong>Contoh:</strong> Komputasi Ilmiah: Peneliti menggunakan metode ini untuk memproses kumpulan data eksperimen yang sangat besar, seperti genomika atau fisika partikel.</p>
+        <p><strong>Contoh:</strong> Rendering Video: Para animator dan editor video menggunakan distributed processing untuk mempercepat proses rendering, di mana tugas dibagi ke beberapa komputer untuk menyelesaikannya lebih cepat.</p>
+        <p><strong>Referensi:</strong> <a href="https://en.wikipedia.org/wiki/Distributed_computing" target="_blank">Wikipedia</a></p>
+      </div>
+    </section>
+
+    <section id="handheld" class="card">
+      <h2>5. Handheld</h2>
+      <button class="expand-btn">Lihat Detail</button>
+      <div class="card-content">
+        <p>Handheld adalah perangkat elektronik portabel yang didesain agar dapat dipegang dan dioperasikan dengan satu atau kedua tangan, dan bisa dibawa kemana mana.</p>
+        <p><strong>Contoh:</strong> Smartphone, tablet, konsol game portable, handheld pc, scnner genggam, dll</p>
+        <p><strong>Referensi:</strong> <a href="https://en.wikipedia.org/wiki/Handheld_device" target="_blank">Wikipedia</a></p>
+      </div>
+    </section>
+
+    <section id="thread" class="card">
+      <h2>6. Thread</h2>
+      <button class="expand-btn">Lihat Detail</button>
+      <div class="card-content">
+        <p>Dalam ilmu komputer , sebuah thread eksekusi adalah urutan instruksi terprogram terkecil yang dapat dikelola secara independen oleh sebuah penjadwal , yang biasanya merupakan bagian dari sistem operasi. Dalam banyak kasus, sebuah thread adalah komponen dari sebuah proses.</p>
+        <p><strong>Contoh:</strong> Browser membuka banyak tab dengan thread berbeda.</p>
+        <p><strong>Referensi:</strong> <a href="https://en.wikipedia.org/wiki/Thread_(computing)" target="_blank">Wikipedia</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Subhan
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
